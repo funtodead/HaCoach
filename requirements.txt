@@ -5,3 +5,4 @@ aiohttp
 requests
 google-generativeai
 google-genai
+supabase
