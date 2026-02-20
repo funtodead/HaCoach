@@ -6,3 +6,4 @@ requests
 google-generativeai
 google-genai
 supabase
+apscheduler
